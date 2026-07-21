@@ -1,0 +1,5 @@
+FunPayAPI
+python-dotenv
+httpx
+aiogram
+fragment-api-py
